@@ -9,6 +9,9 @@ Cockpit 从版本 10 （Buster） 开始在 Debian 中可用。
 apt install -t ${VERSION_CODENAME}-backports cockpit pcp python3-pcp -y
 ```
 ## 2、安装Cockpit附属组件
+
+> ⚠️ **Debian 13 (trixie) 注意**：Debian 13 官方仓库已提供 `cockpit-files` 文件管理器，可替代 45Drives 的 Navigator。安装核心组件时加上 `cockpit-files` 即可。45Drives 软件源暂不支持 Debian 13，如需 File Sharing 和 Identities 组件，请从 [45Drives GitHub](https://github.com/45Drives) 手动下载 .deb 包安装。
+
 **官方组件**  
 1、虚拟机，在浏览器中创建、运行和管理虚拟机。（按需安装，非必要插件）
 ```

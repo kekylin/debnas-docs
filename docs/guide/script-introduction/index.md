@@ -126,11 +126,14 @@
 - **Debian 13 (trixie)**：手动下载并安装 45Drives 组件（.deb 包）
 
 **安装的组件**：
-- **核心组件**：cockpit、pcp、python3-pcp、tuned
+- **核心组件**：
+  - Debian 12：cockpit、pcp、python3-pcp、tuned
+  - Debian 13：cockpit、cockpit-files（文件管理器）、pcp、python3-pcp、tuned
 - **45Drives 扩展组件**：
-  - Navigator - 文件浏览器
-  - File Sharing - 文件共享管理
-  - Identities - 用户身份管理
+  - Debian 12（通过软件源安装）：Navigator（文件浏览器）、File Sharing（文件共享管理）、Identities（用户身份管理）
+  - Debian 13（手动下载安装）：File Sharing（文件共享管理）、Identities（用户身份管理）
+
+> 💡 Debian 13 使用官方的 cockpit-files 替代 45Drives 的 Navigator 文件浏览器，因此不再需要手动安装 Navigator。
 
 **智能下载**：
 - 自动选择最优 GitHub 镜像源下载组件（支持多个镜像站，并发测速选择延迟最低的镜像站）
