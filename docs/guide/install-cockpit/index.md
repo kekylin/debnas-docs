@@ -13,12 +13,17 @@ apt install -t ${VERSION_CODENAME}-backports cockpit pcp python3-pcp -y
 > ⚠️ **Debian 13 (trixie) 注意**：Debian 13 官方仓库已提供 `cockpit-files` 文件管理器，可替代 45Drives 的 Navigator。安装核心组件时加上 `cockpit-files` 即可。45Drives 软件源暂不支持 Debian 13，如需 File Sharing 和 Identities 组件，请从 [45Drives GitHub](https://github.com/45Drives) 手动下载 .deb 包安装。
 
 **官方组件**  
-1、虚拟机，在浏览器中创建、运行和管理虚拟机。（按需安装，非必要插件）
+1、Files 文件管理器，Cockpit 官方文件浏览器。（仅 Debian 13 可用，Debian 12 无此包）
+```
+. /etc/os-release
+apt install -t ${VERSION_CODENAME}-backports cockpit-files -y
+```
+2、虚拟机，在浏览器中创建、运行和管理虚拟机。（按需安装，非必要插件）
 ```
 . /etc/os-release
 apt install -t ${VERSION_CODENAME}-backports cockpit-machines -y
 ```
-2、Podman 容器，在浏览器中下载、使用和管理容器。（按需安装，非必要插件）
+3、Podman 容器，在浏览器中下载、使用和管理容器。（按需安装，非必要插件）
 ```
 . /etc/os-release
 apt install -t ${VERSION_CODENAME}-backports cockpit-podman -y
