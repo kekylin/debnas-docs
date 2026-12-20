@@ -130,3 +130,14 @@
   /* Algolia 搜索框主色 */
   --docsearch-primary-color: var(--vp-c-brand-1) !important; /* 搜索框高亮颜色，修改后影响搜索框和结果的主题色 */
 }
+
+/**
+ * 组件：文档表格
+ * 功能指南与项目概览的分类列使用链接文本，宽度允许时保持一行。
+ * 640px 以下不强制，让窄屏表格继续自然换行。
+ */
+@media (min-width: 640px) {
+  .vp-doc table td:first-child > a {
+    white-space: nowrap;
+  }
+}

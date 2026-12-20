@@ -1,4 +1,7 @@
 # 安装管理面板
+
+> 使用 DebNAS 脚本时，Cockpit 及相关组件可直接在菜单中安装：「管理面板 → 安装 Cockpit 面板 / 安装 45Drives 官方插件 / 安装虚拟机组件 / Cockpit 外网访问 / 登录页壁纸」。功能说明见[管理面板](/guide/script-introduction/panel)。本页为不使用脚本时的手动部署参考。
+
 Cockpit 使 Linux 易于使用。您不必在命令行中记住命令。
 在 Web 浏览器中查看服务器并使用鼠标执行系统任务。启动容器、管理存储、配置网络和检查日志都很容易。基本上，您可以将Cockpit视为图形化的“桌面界面”，但适用于单个服务器。
 ## 1、安装Cockpit
@@ -10,7 +13,7 @@ apt install -t ${VERSION_CODENAME}-backports cockpit pcp python3-pcp -y
 ```
 ## 2、安装Cockpit附属组件
 
-> ⚠️ **Debian 13 (trixie) 注意**：Debian 13 官方仓库已提供 `cockpit-files` 文件管理器，可替代 45Drives 的 Navigator。安装核心组件时加上 `cockpit-files` 即可。45Drives 软件源暂不支持 Debian 13，如需 File Sharing 和 Identities 组件，请从 [45Drives GitHub](https://github.com/45Drives) 手动下载 .deb 包安装。
+> ⚠️ **Debian 13 (trixie) 注意**：Debian 13 官方仓库已提供 `cockpit-files` 文件管理器，可替代 45Drives 的 Navigator。安装核心组件时加上 `cockpit-files` 即可。45Drives 软件源同时提供 bookworm 与 trixie 的仓库（DebNAS 的「安装 45Drives 官方插件」模块会在 Debian 12/13 上写入对应软件源）；使用脚本时无需手动执行下面的安装脚本，只需运行该模块即可安装 File Sharing 和 Identities。
 
 **官方组件**  
 1、Files 文件管理器，Cockpit 官方文件浏览器。（仅 Debian 13 可用，Debian 12 无此包）

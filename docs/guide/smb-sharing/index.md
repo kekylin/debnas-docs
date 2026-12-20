@@ -1,7 +1,7 @@
 # Cockpit启用SMB文件共享
 ## 一、安装必备Cockpit附属组件
 ### 1.1 配置45Drives Repo安装脚本
-【注意：如果是通过本项目脚本安装的Cockpit，默认已安装好Navigator、File Sharing、Identities组件，请跳过此步骤。】  
+【注意：如果是通过 DebNAS 脚本安装的 Cockpit，请在菜单中运行「管理面板 → 安装 45Drives 官方插件」来安装 File Sharing 和 Identities（脚本不安装 Navigator），然后跳到第二步。】  
 
 安装脚本将自动检测您的发行版并将适当的文件添加到您的系统。该脚本还将保存任何与 45Drives 相关的旧存储库（如果存在）。
 下面的命令将下载并运行脚本，而不会在您的系统上留下任何东西！

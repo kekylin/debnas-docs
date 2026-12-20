@@ -33,7 +33,37 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: '快速开始', link: '/guide/getting-started/' },
-            { text: '脚本介绍', link: '/guide/script-introduction/' }
+            {
+              text: '功能指南',
+              link: '/guide/script-introduction/',
+              collapsed: false,
+              items: [
+                { text: '基础系统', link: '/guide/script-introduction/basic' },
+                { text: '管理面板', link: '/guide/script-introduction/panel' },
+                { text: '安全防护', link: '/guide/script-introduction/security' },
+                { text: '容器管理', link: '/guide/script-introduction/containers' },
+                { text: '通知服务', link: '/guide/script-introduction/notifications' },
+                { text: '系统维护', link: '/guide/script-introduction/maintenance' },
+                { text: '系统工具', link: '/guide/script-introduction/tools' },
+                { text: '一键部署', link: '/guide/script-introduction/solutions' },
+                { text: '关于项目', link: '/guide/script-introduction/about-project' }
+              ]
+            }
+          ]
+        },
+        {
+          text: '帮助与排障',
+          collapsed: false,
+          items: [
+            { text: '遇到问题', link: '/guide/troubleshooting/' },
+            { text: '常见问题', link: '/guide/faq-debnas/' }
+          ]
+        },
+        {
+          text: '进阶参考',
+          collapsed: false,
+          items: [
+            { text: '高级参考', link: '/guide/advanced-reference/' }
           ]
         },
         {
@@ -59,14 +89,6 @@ export default defineConfig({
             { text: '启用SMB文件共享', link: '/guide/smb-sharing/' },
             { text: 'Nginx反代限制国外IP访问', link: '/guide/nginx-foreign-ip-block/' },
             { text: '内网穿透服务Tailscale', link: '/guide/tailscale-tunnel-service/' }
-          ]
-        },
-        {
-          text: '问答',
-          collapsed: false,
-          items: [
-            { text: '常见问题', link: '/guide/faq-debnas/' },
-            { text: '故障排除', link: '/guide/troubleshooting/' }
           ]
         }
       ],

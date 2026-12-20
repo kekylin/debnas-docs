@@ -1,4 +1,7 @@
 # Docker服务
+
+> 使用 DebNAS 脚本时，Docker 安装、镜像加速和容器应用可直接在菜单「容器管理」中完成，见[容器管理](/guide/script-introduction/containers)。本页为不使用脚本时的手动部署参考。
+
 ## 1、容器管理
 在新主机上首次安装 Docker Engine 之前，需要设置 Dockerapt存储库。之后，您可以从存储库安装和更新 Docker。
 1、设置 Docker 的apt存储库：

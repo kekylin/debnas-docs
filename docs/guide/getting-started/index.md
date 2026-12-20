@@ -24,7 +24,7 @@ su -
 bash <(wget -qO- https://gitee.com/kekylin/debnas/raw/main/install.sh)
 ```
 
-安装器会下载并校验程序包（SHA-256），部署到 `/opt/debnas`，自动完成数据迁移，然后直接进入交互菜单。如果机器上已经装过 DebNAS，终端会问你要不要覆盖更新。
+安装器会下载并校验程序包（SHA-256），部署到 `/opt/debnas`，自动完成数据迁移，然后直接进入交互菜单。如果机器上已经装过 DebNAS，会直接覆盖更新并保留配置和状态。
 
 ::: details 其他安装方式（国际来源、固定版本、开发分支）
 **国际来源**：把下载来源切成 `global`：
