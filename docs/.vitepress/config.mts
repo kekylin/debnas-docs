@@ -90,6 +90,13 @@ export default defineConfig({
             { text: 'Nginx反代限制国外IP访问', link: '/guide/nginx-foreign-ip-block/' },
             { text: '内网穿透服务Tailscale', link: '/guide/tailscale-tunnel-service/' }
           ]
+        },
+        {
+          text: '安全防护指南',
+          collapsed: false,
+          items: [
+            { text: '家庭 NAS 安全防护指南', link: '/guide/nas-security-guide/' }
+          ]
         }
       ],
       '/docker/': [

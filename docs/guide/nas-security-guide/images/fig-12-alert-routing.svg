@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="安全告警的分级与通知通道">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .h14{font-size:16px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .s12{font-size:12.5px;fill:#475569}
+      .red{fill:#b91c1c}
+      .amber{fill:#b45309}
+      .blue{fill:#1d4ed8}
+      .panel{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5}
+      .high{fill:#fef2f2;stroke:#f87171;stroke-width:1.5}
+      .mid{fill:#fffbeb;stroke:#fbbf24;stroke-width:1.5}
+      .chan{fill:#f8fafc;stroke:#cbd5e1;stroke-width:1.5}
+      .indep{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .line{stroke:#64748b;stroke-width:1.8;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="520" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">安全告警的分级与通知通道</text>
+  <text x="30" y="66" class="s">监测发现异常，告警负责通知管理者；告警通道应与 NAS 本机解耦。</text>
+
+  <rect x="25" y="95" width="230" height="320" rx="14" class="panel"/>
+  <text x="45" y="125" class="h">监测来源</text>
+  <text x="45" y="145" class="s">对应第 09、10、11 章</text>
+  <circle cx="51" cy="174" r="4" fill="#2563eb"/>
+  <text x="64" y="179" class="s">登录与账户异常</text>
+  <circle cx="51" cy="202" r="4" fill="#2563eb"/>
+  <text x="64" y="207" class="s">管理员创建与权限变更</text>
+  <circle cx="51" cy="230" r="4" fill="#2563eb"/>
+  <text x="64" y="235" class="s">关键服务或防护停止</text>
+  <circle cx="51" cy="258" r="4" fill="#2563eb"/>
+  <text x="64" y="263" class="s">未知端口或异常容器</text>
+  <circle cx="51" cy="286" r="4" fill="#2563eb"/>
+  <text x="64" y="291" class="s">大量文件改动或异常外传</text>
+  <circle cx="51" cy="314" r="4" fill="#2563eb"/>
+  <text x="64" y="319" class="s">磁盘、空间与备份异常</text>
+  <text x="45" y="350" class="s12">监测到异常后，</text>
+  <text x="45" y="369" class="s12">只有值得人工介入的事件</text>
+  <text x="45" y="388" class="s12">才应产生告警。</text>
+
+  <rect x="335" y="95" width="230" height="320" rx="14" class="panel"/>
+  <text x="355" y="125" class="h">告警分级</text>
+  <rect x="350" y="152" width="200" height="108" rx="10" class="high"/>
+  <text x="366" y="180" class="h14 red">高危 · 立即通知</text>
+  <text x="366" y="201" class="s">陌生 IP 登录 / 权限变更</text>
+  <text x="366" y="222" class="s">服务停止 / 备份失败</text>
+  <text x="366" y="243" class="s">大量文件改动 / 异常外传</text>
+  <rect x="350" y="278" width="200" height="108" rx="10" class="mid"/>
+  <text x="366" y="306" class="h14 amber">中危 · 汇总通知</text>
+  <text x="366" y="330" class="s">存储空间不足</text>
+  <text x="366" y="350" class="s">频繁登录失败</text>
+
+  <rect x="645" y="95" width="230" height="320" rx="14" class="panel"/>
+  <text x="665" y="125" class="h">通知通道</text>
+  <rect x="660" y="152" width="200" height="52" rx="10" class="chan"/>
+  <text x="760" y="183" text-anchor="middle" class="h14">即时通信软件</text>
+  <rect x="660" y="218" width="200" height="52" rx="10" class="chan"/>
+  <text x="760" y="249" text-anchor="middle" class="h14">管理者邮箱</text>
+  <rect x="660" y="284" width="200" height="92" rx="10" class="indep"/>
+  <text x="760" y="316" text-anchor="middle" class="h14 blue">独立设备 / 外部监测</text>
+  <text x="760" y="340" text-anchor="middle" class="s">NAS 失联时仍能告警</text>
+  <text x="760" y="360" text-anchor="middle" class="s">定期测试通道可用</text>
+
+  <path d="M261,255 H329" class="line"/>
+  <path d="M571,255 H639" class="line"/>
+
+  <rect x="25" y="445" width="850" height="48" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="450" y="474" text-anchor="middle" class="s">区分级别与频率，避免告警疲劳 · 告警系统不完全依赖 NAS 本机 · 定期发送测试告警</text>
+</svg>

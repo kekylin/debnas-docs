@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="存储机制的防护范围矩阵">
+  <defs>
+    <clipPath id="card">
+      <rect x="50" y="90" width="800" height="345" rx="14"/>
+    </clipPath>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .row{font-size:16px}
+      .yes circle{fill:#dcfce7;stroke:#4ade80;stroke-width:1.5}
+      .yes text{fill:#15803d;font-size:16px;font-weight:700}
+      .part circle{fill:#fef3c7;stroke:#fbbf24;stroke-width:1.5}
+      .part text{fill:#b45309;font-size:16px;font-weight:700}
+      .no circle{fill:#fee2e2;stroke:#f87171;stroke-width:1.5}
+      .no text{fill:#b91c1c;font-size:16px;font-weight:700}
+      .grid{stroke:#e2e8f0;stroke-width:1}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="520" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">存储机制的防护范围</text>
+  <text x="30" y="66" class="s">磁盘冗余、快照、备份与加密解决不同问题，不能相互替代。</text>
+
+  <g clip-path="url(#card)">
+    <rect x="50" y="90" width="800" height="345" fill="#ffffff"/>
+    <rect x="50" y="90" width="800" height="60" fill="#f1f5f9"/>
+  </g>
+  <rect x="50" y="90" width="800" height="345" rx="14" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="70" y="126" class="h">威胁 ＼ 机制</text>
+  <text x="307" y="118" text-anchor="middle" class="h">RAID / 存储池</text>
+  <text x="307" y="138" text-anchor="middle" class="s">容忍硬盘故障</text>
+  <text x="462" y="118" text-anchor="middle" class="h">快照</text>
+  <text x="462" y="138" text-anchor="middle" class="s">回退时间点</text>
+  <text x="617" y="118" text-anchor="middle" class="h">备份</text>
+  <text x="617" y="138" text-anchor="middle" class="s">独立副本恢复</text>
+  <text x="772" y="118" text-anchor="middle" class="h">加密</text>
+  <text x="772" y="138" text-anchor="middle" class="s">离线数据保密</text>
+
+  <path d="M50,150 H850 M50,207 H850 M50,264 H850 M50,321 H850 M50,378 H850 M50,435 H850" class="grid"/>
+  <path d="M230,150 V435 M385,150 V435 M540,150 V435 M695,150 V435" class="grid"/>
+
+  <text x="70" y="183" class="row">硬盘故障</text>
+  <g class="yes"><circle cx="307" cy="175" r="17"/><text x="307" y="182" text-anchor="middle">✓</text></g>
+  <g class="part"><circle cx="462" cy="175" r="17"/><text x="462" y="182" text-anchor="middle">△</text></g>
+  <g class="yes"><circle cx="617" cy="175" r="17"/><text x="617" y="182" text-anchor="middle">✓</text></g>
+  <g class="no"><circle cx="772" cy="175" r="17"/><text x="772" y="182" text-anchor="middle">✗</text></g>
+
+  <text x="70" y="240" class="row">误删除</text>
+  <g class="no"><circle cx="307" cy="232" r="17"/><text x="307" y="239" text-anchor="middle">✗</text></g>
+  <g class="yes"><circle cx="462" cy="232" r="17"/><text x="462" y="239" text-anchor="middle">✓</text></g>
+  <g class="yes"><circle cx="617" cy="232" r="17"/><text x="617" y="239" text-anchor="middle">✓</text></g>
+  <g class="no"><circle cx="772" cy="232" r="17"/><text x="772" y="239" text-anchor="middle">✗</text></g>
+
+  <text x="70" y="297" class="row">勒索加密</text>
+  <g class="no"><circle cx="307" cy="289" r="17"/><text x="307" y="296" text-anchor="middle">✗</text></g>
+  <g class="part"><circle cx="462" cy="289" r="17"/><text x="462" y="296" text-anchor="middle">△</text></g>
+  <g class="yes"><circle cx="617" cy="289" r="17"/><text x="617" y="296" text-anchor="middle">✓</text></g>
+  <g class="no"><circle cx="772" cy="289" r="17"/><text x="772" y="296" text-anchor="middle">✗</text></g>
+
+  <text x="70" y="354" class="row">设备丢失 / 被盗</text>
+  <g class="no"><circle cx="307" cy="346" r="17"/><text x="307" y="353" text-anchor="middle">✗</text></g>
+  <g class="no"><circle cx="462" cy="346" r="17"/><text x="462" y="353" text-anchor="middle">✗</text></g>
+  <g class="part"><circle cx="617" cy="346" r="17"/><text x="617" y="353" text-anchor="middle">△</text></g>
+  <g class="yes"><circle cx="772" cy="346" r="17"/><text x="772" y="353" text-anchor="middle">✓</text></g>
+
+  <text x="70" y="411" class="row">管理权限失守</text>
+  <g class="no"><circle cx="307" cy="403" r="17"/><text x="307" y="410" text-anchor="middle">✗</text></g>
+  <g class="no"><circle cx="462" cy="403" r="17"/><text x="462" y="410" text-anchor="middle">✗</text></g>
+  <g class="part"><circle cx="617" cy="403" r="17"/><text x="617" y="410" text-anchor="middle">△</text></g>
+  <g class="no"><circle cx="772" cy="403" r="17"/><text x="772" y="410" text-anchor="middle">✗</text></g>
+
+  <circle cx="72" cy="463" r="9" fill="#dcfce7" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="72" y="467.5" text-anchor="middle" style="fill:#15803d;font-size:12.5px;font-weight:700">✓</text>
+  <text x="88" y="468" class="s">能应对</text>
+  <circle cx="190" cy="463" r="9" fill="#fef3c7" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="190" y="467.5" text-anchor="middle" style="fill:#b45309;font-size:12.5px;font-weight:700">△</text>
+  <text x="206" y="468" class="s">满足条件才有效</text>
+  <circle cx="360" cy="463" r="9" fill="#fee2e2" stroke="#f87171" stroke-width="1.5"/>
+  <text x="360" y="467.5" text-anchor="middle" style="fill:#b91c1c;font-size:12.5px;font-weight:700">✗</text>
+  <text x="376" y="468" class="s">不能应对</text>
+
+  <text x="70" y="498" class="s">△ 的条件：离线或不可变副本、独立备份账户、未被一并清除的快照。</text>
+</svg>

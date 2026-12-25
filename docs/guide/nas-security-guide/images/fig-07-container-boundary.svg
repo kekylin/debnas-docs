@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" role="img" aria-label="容器部署的安全边界">
+  <defs>
+    <marker id="arrowr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .red{fill:#b91c1c}
+      .green{fill:#15803d}
+      .blue{fill:#1d4ed8}
+      .host{fill:#f8fafc;stroke:#94a3b8;stroke-width:1.5}
+      .container{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .resource{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5}
+      .ok{font-size:13px;fill:#15803d}
+      .riskline{font-size:13px;fill:#b91c1c}
+      .line{stroke:#dc2626;stroke-width:1.6;fill:none;marker-end:url(#arrowr)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="570" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">容器部署的安全边界</text>
+  <text x="30" y="66" class="s">容器与宿主机共享内核；错误的权限与挂载会让容器越过隔离边界，等同于控制宿主机。</text>
+
+  <rect x="30" y="88" width="840" height="425" rx="16" class="host"/>
+  <text x="50" y="116" class="h">宿主机 NAS</text>
+  <text x="150" y="116" class="s">容器与宿主机共享内核</text>
+
+  <rect x="60" y="170" width="300" height="240" rx="14" class="container"/>
+  <text x="80" y="200" class="h blue">第三方应用容器</text>
+  <text x="80" y="236" class="ok">✓ 以非 root 身份运行</text>
+  <text x="80" y="262" class="ok">✓ 仅挂载业务必需目录</text>
+  <text x="80" y="288" class="ok">✓ 只读挂载（:ro）</text>
+  <text x="80" y="314" class="ok">✓ 不授予额外能力与设备</text>
+  <text x="80" y="340" class="ok">✓ 不使用特权模式</text>
+  <text x="80" y="378" class="s">按第 05 章规划运行身份与目录权限</text>
+
+  <rect x="520" y="150" width="320" height="86" rx="12" class="resource"/>
+  <text x="540" y="178" class="h">Docker Daemon</text>
+  <text x="540" y="201" class="riskline">风险：挂载 /var/run/docker.sock</text>
+  <text x="540" y="221" class="s">可创建任意挂载的容器，接近 root 权限</text>
+
+  <rect x="520" y="255" width="320" height="86" rx="12" class="resource"/>
+  <text x="540" y="283" class="h">宿主机文件系统与重要数据</text>
+  <text x="540" y="306" class="riskline">风险：挂载根目录或整盘读写</text>
+  <text x="540" y="326" class="s">重要目录可能被读取、篡改或删除</text>
+
+  <rect x="520" y="360" width="320" height="86" rx="12" class="resource"/>
+  <text x="540" y="388" class="h">内核与设备</text>
+  <text x="540" y="411" class="riskline">风险：特权模式、额外能力</text>
+  <text x="540" y="431" class="s">共享内核，隔离并非绝对</text>
+
+  <path d="M366,290 C440,290 440,193 514,193" class="line"/>
+  <path d="M366,290 C440,290 440,298 514,298" class="line"/>
+  <path d="M366,290 C440,290 440,403 514,403" class="line"/>
+
+  <text x="450" y="542" text-anchor="middle" class="s">新应用先在独立测试环境验证；容器不是完整虚拟机，不能视为完整的安全隔离边界。</text>
+</svg>

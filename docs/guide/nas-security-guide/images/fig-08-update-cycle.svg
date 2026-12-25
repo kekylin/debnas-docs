@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="更新闭环">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .blue{fill:#1d4ed8}
+      .green{fill:#15803d}
+      .amber{fill:#b45309}
+            .hn{font-size:16px;font-weight:700}
+      .circle{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .n1{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .n2{fill:#f0fdf4;stroke:#4ade80;stroke-width:1.5}
+      .n3{fill:#fffbeb;stroke:#fbbf24;stroke-width:1.5}
+      .n4{fill:#f0fdf4;stroke:#4ade80;stroke-width:1.5}
+      .line{stroke:#64748b;stroke-width:1.8;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="520" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">更新闭环：关注 → 备份 → 更新 → 验证</text>
+  <text x="30" y="66" class="s">系统、应用、容器镜像与路由器固件都属于需要持续维护的安全对象。</text>
+
+  <rect x="330" y="95" width="240" height="72" rx="12" class="n1"/>
+  <text x="450" y="125" text-anchor="middle" class="h blue">① 关注安全公告</text>
+  <text x="450" y="146" text-anchor="middle" class="s">高风险漏洞立即评估</text>
+
+  <rect x="650" y="250" width="235" height="72" rx="12" class="n2"/>
+  <text x="767" y="280" text-anchor="middle" class="h green">② 备份与评估</text>
+  <text x="767" y="301" text-anchor="middle" class="s">备份数据配置，查看兼容性</text>
+
+  <rect x="330" y="400" width="240" height="72" rx="12" class="n3"/>
+  <text x="450" y="430" text-anchor="middle" class="h amber">③ 更新对象</text>
+  <text x="450" y="451" text-anchor="middle" class="s">系统 / 应用 / 镜像 / 固件</text>
+
+  <rect x="15" y="250" width="235" height="72" rx="12" class="n4"/>
+  <text x="132" y="280" text-anchor="middle" class="h green">④ 验证与记录</text>
+  <text x="132" y="301" text-anchor="middle" class="s">服务可用，规则保留，便于回退</text>
+
+  <circle cx="450" cy="284" r="80" class="circle"/>
+  <text x="450" y="280" text-anchor="middle" class="hn blue">更新闭环</text>
+  <text x="450" y="302" text-anchor="middle" class="s">定期检查 · 及时修复</text>
+
+  <path d="M576,131 C660,131 767,165 767,244" class="line"/>
+  <path d="M767,328 C767,390 660,436 576,436" class="line"/>
+  <path d="M324,436 C240,436 132,390 132,328" class="line"/>
+  <path d="M132,244 C132,180 240,131 324,131" class="line"/>
+</svg>

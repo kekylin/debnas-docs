@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" role="img" aria-label="账户与身份认证的分层防护">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .red{fill:#b91c1c}
+      .green{fill:#15803d}
+      .blue{fill:#1d4ed8}
+      .amber{fill:#b45309}
+      .attacker{fill:#fef2f2;stroke:#f87171;stroke-width:1.5}
+      .card{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5}
+      .nas{fill:#f0fdf4;stroke:#4ade80;stroke-width:1.5}
+      .panel1{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .panel2{fill:#fffbeb;stroke:#fbbf24;stroke-width:1.5}
+      .line{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="490" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">账户与身份认证的分层防护</text>
+  <text x="30" y="66" class="s">账户分离、独立强密码、多因素认证与凭据撤销共同构成账户防线，缺一不可。</text>
+
+  <rect x="25" y="150" width="105" height="110" rx="12" class="attacker"/>
+  <text x="77" y="180" text-anchor="middle" class="h red">攻击者</text>
+  <text x="77" y="203" text-anchor="middle" class="s">口令猜测</text>
+  <text x="77" y="221" text-anchor="middle" class="s">撞库 / 复用</text>
+  <text x="77" y="239" text-anchor="middle" class="s">凭据泄露</text>
+
+  <rect x="165" y="130" width="170" height="150" rx="12" class="card"/>
+  <text x="250" y="162" text-anchor="middle" class="h">① 独立账户</text>
+  <text x="250" y="192" text-anchor="middle" class="s">一人一账户，不共用</text>
+  <text x="250" y="214" text-anchor="middle" class="s">修改默认密码</text>
+  <text x="250" y="236" text-anchor="middle" class="s">清理闲置账户</text>
+
+  <rect x="370" y="130" width="170" height="150" rx="12" class="card"/>
+  <text x="455" y="162" text-anchor="middle" class="h">② 唯一强密码</text>
+  <text x="455" y="192" text-anchor="middle" class="s">一户一密，不重复使用</text>
+  <text x="455" y="214" text-anchor="middle" class="s">足够长、难猜测</text>
+  <text x="455" y="236" text-anchor="middle" class="s">密码管理器保存</text>
+
+  <rect x="575" y="130" width="170" height="150" rx="12" class="card"/>
+  <text x="660" y="162" text-anchor="middle" class="h">③ 多因素认证</text>
+  <text x="660" y="192" text-anchor="middle" class="s">管理账户必须开启</text>
+  <text x="660" y="214" text-anchor="middle" class="s">重要公网应用开启</text>
+  <text x="660" y="236" text-anchor="middle" class="s">保管好恢复码</text>
+
+  <rect x="780" y="155" width="100" height="100" rx="12" class="nas"/>
+  <text x="830" y="196" text-anchor="middle" class="h green">NAS</text>
+  <text x="830" y="216" text-anchor="middle" class="s">全部通过</text>
+  <text x="830" y="232" text-anchor="middle" class="s">才可登录</text>
+
+  <path d="M136,205 H159" class="line"/>
+  <path d="M341,205 H364" class="line"/>
+  <path d="M546,205 H569" class="line"/>
+  <path d="M751,205 H774" class="line"/>
+
+  <rect x="40" y="335" width="400" height="125" rx="12" class="panel1"/>
+  <text x="60" y="365" class="h blue">登录异常时的处置</text>
+  <text x="60" y="392" class="s">发现陌生账户或异常登录，及时检查（见第 11 章）</text>
+  <text x="60" y="414" class="s">修改可能已经泄露的密码</text>
+  <text x="60" y="436" class="s">撤销已泄露的登录会话与访问令牌</text>
+
+  <rect x="460" y="335" width="400" height="125" rx="12" class="panel2"/>
+  <text x="480" y="365" class="h amber">常见错误</text>
+  <text x="480" y="392" class="s">多个网站与服务复用同一个密码</text>
+  <text x="480" y="414" class="s">复杂密码写在便签上或以明文保存</text>
+  <text x="480" y="436" class="s">只修改密码，不撤销登录会话与令牌</text>
+</svg>

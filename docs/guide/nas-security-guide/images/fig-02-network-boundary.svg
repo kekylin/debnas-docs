@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" role="img" aria-label="路由器与网络边界防护">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrowb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .red{fill:#b91c1c}
+      .blue{fill:#1d4ed8}
+      .green{fill:#15803d}
+      .amber{fill:#b45309}
+      .net{fill:#e2e8f0;stroke:#94a3b8;stroke-width:1.5}
+      .router{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5}
+      .ok{fill:#f0fdf4;stroke:#4ade80;stroke-width:1.5}
+      .warn{fill:#fffbeb;stroke:#fbbf24;stroke-width:1.5}
+      .bad{fill:#fef2f2;stroke:#f87171;stroke-width:1.5}
+      .mgmt{fill:#fef2f2;stroke:#f87171;stroke-width:1.5}
+      .app{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .vpn{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .box{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5}
+      .line{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#arrow)}
+      .linev{stroke:#2563eb;stroke-width:1.6;fill:none;marker-end:url(#arrowb)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="580" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">路由器与网络边界防护</text>
+  <text x="30" y="66" class="s">入站默认拒绝、按需放行；同时覆盖 IPv4 与 IPv6，不能只看防火墙开关。</text>
+
+  <rect x="25" y="250" width="115" height="80" rx="10" class="net"/>
+  <text x="82" y="285" text-anchor="middle" class="h">互联网</text>
+  <text x="82" y="307" text-anchor="middle" class="s">外部入站流量</text>
+
+  <rect x="230" y="95" width="300" height="390" rx="14" class="router"/>
+  <text x="250" y="128" class="h">路由器 / 防火墙</text>
+  <text x="250" y="148" class="s">入站默认拒绝，仅按需放行</text>
+
+  <rect x="248" y="165" width="264" height="56" rx="10" class="ok"/>
+  <text x="264" y="188" class="h green">IPv4 端口转发</text>
+  <text x="264" y="208" class="s">仅放行必要端口（如高位 HTTPS 端口）</text>
+
+  <rect x="248" y="232" width="264" height="56" rx="10" class="ok"/>
+  <text x="264" y="255" class="h green">IPv6 入站规则</text>
+  <text x="264" y="275" class="s">默认拒绝，按端口放行</text>
+
+  <rect x="248" y="299" width="264" height="56" rx="10" class="warn"/>
+  <text x="264" y="322" class="h amber">UPnP 自动映射</text>
+  <text x="264" y="342" class="s">关闭非必要项，定期核对记录</text>
+
+  <rect x="248" y="366" width="264" height="56" rx="10" class="bad"/>
+  <text x="264" y="389" class="h red">DMZ</text>
+  <text x="264" y="409" class="s">不将 NAS 整体放入 DMZ</text>
+
+  <rect x="640" y="95" width="235" height="215" rx="14" class="box"/>
+  <text x="660" y="125" class="h">NAS 上的服务</text>
+
+  <rect x="655" y="140" width="205" height="72" rx="10" class="mgmt"/>
+  <text x="671" y="164" class="h red">管理类服务</text>
+  <text x="671" y="183" class="s">管理后台 · SSH</text>
+  <text x="671" y="201" class="s red">不直接暴露公网</text>
+
+  <rect x="655" y="224" width="205" height="72" rx="10" class="app"/>
+  <text x="671" y="248" class="h blue">普通应用服务</text>
+  <text x="671" y="267" class="s">Jellyfin · Immich</text>
+  <text x="671" y="285" class="s blue">仅经反向代理高位端口开放</text>
+
+  <rect x="640" y="345" width="235" height="115" rx="14" class="vpn"/>
+  <text x="660" y="375" class="h blue">VPN 等受控通道</text>
+  <text x="660" y="398" class="s">远程设备经 VPN 连入内网，</text>
+  <text x="660" y="418" class="s">再访问管理后台；</text>
+  <text x="660" y="438" class="s">不向公网开放管理端口</text>
+
+  <path d="M143,290 H224" class="line"/>
+  <path d="M536,203 H634" class="line"/>
+  <text x="585" y="190" text-anchor="middle" class="s green">仅高位端口</text>
+  <path d="M536,402 H634" class="linev"/>
+  <text x="585" y="390" text-anchor="middle" class="s blue">仅 VPN 隧道</text>
+
+  <rect x="30" y="515" width="840" height="44" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="50" y="542" class="s">判断边界是否安全：看实际入站规则与外部测试结果，而不是仅看防火墙开关。</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 460" width="1020" height="460" role="img" aria-label="直接暴露与反向代理访问对比">
+  <defs>
+    <marker id="arrowr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .red{fill:#b91c1c}
+      .blue{fill:#1d4ed8}
+      .panel{fill:#ffffff;stroke:#e2e8f0;stroke-width:1.5}
+      .net{fill:#e2e8f0;stroke:#94a3b8;stroke-width:1.5}
+      .router{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5}
+      .app{fill:#f8fafc;stroke:#cbd5e1;stroke-width:1.5}
+      .danger{fill:#fef2f2;stroke:#f87171;stroke-width:1.5}
+      .proxy{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .liner{stroke:#dc2626;stroke-width:1.5;fill:none;marker-end:url(#arrowr)}
+      .lineb{stroke:#2563eb;stroke-width:1.5;fill:none;marker-end:url(#arrowb)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1020" height="460" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">直接暴露与反向代理访问对比</text>
+
+  <rect x="20" y="70" width="480" height="360" rx="14" class="panel"/>
+  <text x="40" y="104" class="h red">直接暴露</text>
+
+  <rect x="40" y="213" width="56" height="64" rx="10" class="net"/>
+  <text x="68" y="250" text-anchor="middle" class="h">互联网</text>
+
+  <rect x="126" y="193" width="92" height="104" rx="10" class="router"/>
+  <text x="172" y="228" text-anchor="middle" class="h">家用路由器</text>
+  <text x="172" y="252" text-anchor="middle" class="s">端口转发</text>
+  <text x="172" y="272" text-anchor="middle" class="s">逐应用映射</text>
+
+  <rect x="400" y="145" width="80" height="52" rx="10" class="danger"/>
+  <text x="440" y="167" text-anchor="middle" class="s">应用 A</text>
+  <text x="440" y="185" text-anchor="middle" class="s">:8096</text>
+  <rect x="400" y="219" width="80" height="52" rx="10" class="danger"/>
+  <text x="440" y="241" text-anchor="middle" class="s">应用 B</text>
+  <text x="440" y="259" text-anchor="middle" class="s">:2283</text>
+  <rect x="400" y="293" width="80" height="52" rx="10" class="danger"/>
+  <text x="440" y="315" text-anchor="middle" class="s">应用 C</text>
+  <text x="440" y="333" text-anchor="middle" class="s">:8080</text>
+
+  <path d="M102,245 H120" class="liner"/>
+  <path d="M218,245 C307,245 305,171 394,171" class="liner"/>
+  <path d="M218,245 H394" class="liner"/>
+  <path d="M218,245 C307,245 305,319 394,319" class="liner"/>
+
+  <text x="40" y="385" class="s">路由器逐应用映射端口，每个应用各自暴露</text>
+  <text x="40" y="407" class="s">暴露面随应用数量增长；证书、限流与日志分散</text>
+
+  <rect x="520" y="70" width="480" height="360" rx="14" class="panel"/>
+  <text x="540" y="104" class="h blue">反向代理</text>
+
+  <rect x="540" y="213" width="56" height="64" rx="10" class="net"/>
+  <text x="568" y="250" text-anchor="middle" class="h">互联网</text>
+
+  <rect x="620" y="193" width="94" height="104" rx="10" class="router"/>
+  <text x="667" y="228" text-anchor="middle" class="h">家用路由器</text>
+  <text x="667" y="252" text-anchor="middle" class="s">仅转发高位端口</text>
+  <text x="667" y="272" text-anchor="middle" class="s">其余关闭</text>
+
+  <rect x="738" y="193" width="100" height="104" rx="10" class="proxy"/>
+  <text x="788" y="228" text-anchor="middle" class="h blue">反向代理</text>
+  <text x="788" y="252" text-anchor="middle" class="s blue">仅开放高位端口</text>
+  <text x="788" y="272" text-anchor="middle" class="s blue">HTTPS</text>
+
+  <rect x="900" y="145" width="80" height="52" rx="10" class="app"/>
+  <text x="940" y="167" text-anchor="middle" class="s">A /jellyfin</text>
+  <text x="940" y="185" text-anchor="middle" class="s">:8096 内网</text>
+  <rect x="900" y="219" width="80" height="52" rx="10" class="app"/>
+  <text x="940" y="241" text-anchor="middle" class="s">B /photos</text>
+  <text x="940" y="259" text-anchor="middle" class="s">:2283 内网</text>
+  <rect x="900" y="293" width="80" height="52" rx="10" class="app"/>
+  <text x="940" y="315" text-anchor="middle" class="s">C /blog</text>
+  <text x="940" y="333" text-anchor="middle" class="s">:8080 内网</text>
+
+  <path d="M602,245 H614" class="lineb"/>
+  <path d="M720,245 H732" class="lineb"/>
+  <path d="M838,245 C858,245 856,171 894,171" class="lineb"/>
+  <path d="M838,245 H894" class="lineb"/>
+  <path d="M838,245 C858,245 856,319 894,319" class="lineb"/>
+
+  <text x="540" y="385" class="s">路由器仅转发高位端口；统一证书、限流与访问日志</text>
+  <text x="540" y="407" class="s">后端仅允许反向代理访问，防止绕过</text>
+</svg>

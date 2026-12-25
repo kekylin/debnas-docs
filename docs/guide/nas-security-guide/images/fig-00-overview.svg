@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 452" width="900" height="452" role="img" aria-label="家庭 NAS 安全防护：实施前、五层防线与实施后效果">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrowr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+    <clipPath id="shieldClip">
+      <path d="M 325,128 Q 325,120 333,120 L 567,120 Q 575,120 575,128 L 575,340 Q 575,408 450,420 Q 325,408 325,340 Z"/>
+    </clipPath>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .lbl{font-size:13px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .rng{font-size:12.5px;font-weight:600}
+      .blue{fill:#1d4ed8}
+      .amber{fill:#b45309}
+      .green{fill:#15803d}
+      .red{fill:#b91c1c}
+      .net{fill:#e2e8f0;stroke:#94a3b8;stroke-width:1.5}
+      .routerbad{fill:#ffffff;stroke:#f87171;stroke-width:1.5}
+      .routergood{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .nasbad{fill:#ffffff;stroke:#f87171;stroke-width:1.5}
+      .goodshield{fill:#f0fdf4;stroke:#4ade80;stroke-width:1.5}
+      .flow{stroke:#64748b;stroke-width:1.8;fill:none;marker-end:url(#arrow)}
+      .badline{stroke:#dc2626;stroke-width:1.6;fill:none;marker-end:url(#arrowr)}
+      .goodline{stroke:#16a34a;stroke-width:1.6;fill:none;marker-end:url(#arrowg)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="452" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">家庭 NAS 安全防护总览</text>
+  <text x="30" y="66" class="s">实施前门户大开；按五层防线落实 13 项措施后，入口可控、异常可察、数据可恢复。</text>
+
+  <!-- 实施前 -->
+  <text x="153" y="104" text-anchor="middle" class="h red">实施前</text>
+  <rect x="20" y="213" width="54" height="40" rx="8" class="net"/>
+  <text x="47" y="238" text-anchor="middle" class="lbl">互联网</text>
+
+  <rect x="104" y="206" width="84" height="54" rx="8" class="routerbad"/>
+  <text x="146" y="228" text-anchor="middle" class="lbl">家用路由器</text>
+  <text x="146" y="247" text-anchor="middle" class="rng red">多端口转发</text>
+
+  <rect x="216" y="201" width="70" height="64" rx="8" class="nasbad"/>
+  <rect x="225" y="211" width="52" height="9" rx="2" fill="#fee2e2" stroke="#f87171" stroke-width="1"/>
+  <rect x="225" y="225" width="52" height="9" rx="2" fill="#fee2e2" stroke="#f87171" stroke-width="1"/>
+  <rect x="225" y="239" width="52" height="9" rx="2" fill="#fee2e2" stroke="#f87171" stroke-width="1"/>
+  <text x="251" y="285" text-anchor="middle" class="lbl">家庭 NAS</text>
+
+  <path d="M80,233 H98" class="badline"/>
+  <path d="M194,233 H210" class="badline"/>
+
+  <text x="153" y="348" text-anchor="middle" class="s">管理后台与 SSH 暴露</text>
+  <text x="153" y="370" text-anchor="middle" class="s">密码复用 · 软件来源不明</text>
+  <text x="153" y="404" text-anchor="middle" class="h red">后果：一处失守，整机受损</text>
+
+  <path d="M292,233 H319" class="flow"/>
+
+  <!-- 具体措施：五层盾牌 -->
+  <text x="450" y="104" text-anchor="middle" class="h">具体措施：五层防线 · 13 项措施</text>
+  <g clip-path="url(#shieldClip)">
+    <rect x="325" y="120" width="250" height="58" fill="#eff6ff"/>
+    <circle cx="356" cy="149" r="15" fill="#2563eb"/>
+    <rect x="350.0" y="141.0" width="12.0" height="17.0" rx="2.0" fill="none" stroke="#ffffff" stroke-width="1.6"/><circle cx="358.0" cy="149.5" r="1.3" fill="#ffffff"/>
+    <text x="382" y="155" class="h blue">减少攻击入口</text>
+    <text x="558" y="155" text-anchor="end" class="rng blue">01–03</text>
+    <rect x="325" y="182" width="250" height="58" fill="#eff6ff"/>
+    <circle cx="356" cy="211" r="15" fill="#2563eb"/>
+    <rect x="350.0" y="210.0" width="12.0" height="10.0" rx="1.5" fill="none" stroke="#ffffff" stroke-width="1.6"/><path d="M 352.0,210.0 V 206.0 a4.0,4.0 0 0 1 8.0,0 V 210.0" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="382" y="217" class="h blue">管住身份与权限</text>
+    <text x="558" y="217" text-anchor="end" class="rng blue">04–05</text>
+    <rect x="325" y="244" width="250" height="58" fill="#eff6ff"/>
+    <circle cx="356" cy="273" r="15" fill="#2563eb"/>
+    <path d="M 356,265.0 V 277.0 M 352.0,273.0 L 356,277.0 L 360.0,273.0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 349.0,281.0 H 363.0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="382" y="279" class="h blue">控制软件风险</text>
+    <text x="558" y="279" text-anchor="end" class="rng blue">06–08</text>
+    <rect x="325" y="306" width="250" height="58" fill="#fffbeb"/>
+    <circle cx="356" cy="335" r="15" fill="#d97706"/>
+    <path d="M 346.0,335 Q 356,326.0 366.0,335 Q 356,344.0 346.0,335 Z" fill="none" stroke="#ffffff" stroke-width="1.6"/><circle cx="356" cy="335" r="3.0" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="382" y="341" class="h amber">及时发现异常</text>
+    <text x="558" y="341" text-anchor="end" class="rng amber">11–12</text>
+    <rect x="325" y="368" width="250" height="52" fill="#f0fdf4"/>
+    <circle cx="372" cy="382" r="13" fill="#16a34a"/>
+    <ellipse cx="372" cy="376.8" rx="6.1" ry="2.6" fill="none" stroke="#ffffff" stroke-width="1.6"/><path d="M 365.9,376.8 V 387.2 A6.1,2.6 0 0 0 378.1,387.2 V 376.8" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="394" y="388" class="h green">确保可恢复</text>
+    <text x="548" y="388" text-anchor="end" class="rng green">09 / 10 / 13</text>
+  </g>
+  <path d="M 325,128 Q 325,120 333,120 L 567,120 Q 575,120 575,128 L 575,340 Q 575,408 450,420 Q 325,408 325,340 Z" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <path d="M581,233 H606" class="flow"/>
+
+  <!-- 实施后 -->
+  <text x="748" y="104" text-anchor="middle" class="h green">实施后</text>
+  <rect x="612" y="206" width="104" height="54" rx="8" class="routergood"/>
+  <text x="664" y="228" text-anchor="middle" class="lbl blue">家用路由器</text>
+  <text x="664" y="247" text-anchor="middle" class="rng green">仅转发高位端口</text>
+
+  <path d="M722,233 H760" class="goodline"/>
+
+  <path d="M 766,190 Q 766,178 778,178 L 864,178 Q 876,178 876,190 L 876,238 Q 876,276 821,302 Q 766,276 766,238 Z" class="goodshield"/>
+  <rect x="796" y="200" width="50" height="64" rx="6" fill="#ffffff" stroke="#4ade80" stroke-width="1.5"/>
+  <rect x="804" y="210" width="34" height="9" rx="2" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+  <rect x="804" y="224" width="34" height="9" rx="2" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+  <rect x="804" y="238" width="34" height="9" rx="2" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+  <circle cx="862" cy="190" r="12" fill="#16a34a"/>
+  <path d="M 857,190 L 860,193 L 867,186" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="821" y="324" text-anchor="middle" class="lbl green">家庭 NAS</text>
+
+  <text x="748" y="348" text-anchor="middle" class="s">仅高位端口入口 · 独立凭据 + MFA</text>
+  <text x="748" y="370" text-anchor="middle" class="s">异常可察 · 数据可恢复</text>
+  <text x="748" y="404" text-anchor="middle" class="h green">效果：可控、可察、可恢复</text>
+</svg>

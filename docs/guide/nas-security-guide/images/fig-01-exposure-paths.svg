@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-label="公网暴露路径与服务分类">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .red{fill:#b91c1c}
+      .blue{fill:#1d4ed8}
+      .internet{fill:#e2e8f0;stroke:#94a3b8;stroke-width:1.5}
+      .path{fill:#ffffff;stroke:#cbd5e1;stroke-width:1.5}
+      .box{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5}
+      .mgmt{fill:#fef2f2;stroke:#f87171;stroke-width:1.5}
+      .app{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .line{stroke:#64748b;stroke-width:1.5;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="540" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">公网暴露路径与服务分类</text>
+  <text x="30" y="66" class="s">NAS 的服务可能经由多种路径暴露到公网，不能只检查其中一种。</text>
+
+  <rect x="30" y="204" width="130" height="80" rx="10" class="internet"/>
+  <text x="95" y="239" text-anchor="middle" class="h">互联网</text>
+  <text x="95" y="262" text-anchor="middle" class="s">扫描器与外部访问</text>
+
+  <rect x="250" y="89" width="310" height="64" rx="10" class="path"/>
+  <text x="268" y="115" class="h">① 端口转发（手动映射）</text>
+  <text x="268" y="136" class="s">仅放行业务真正需要的端口</text>
+
+  <rect x="250" y="171" width="310" height="64" rx="10" class="path"/>
+  <text x="268" y="197" class="h">② UPnP 自动映射</text>
+  <text x="268" y="218" class="s">关闭不必要的自动映射，定期核对记录</text>
+
+  <rect x="250" y="253" width="310" height="64" rx="10" class="path"/>
+  <text x="268" y="279" class="h">③ IPv6 直接路由</text>
+  <text x="268" y="300" class="s">地址全球可路由，不依赖端口映射</text>
+
+  <rect x="250" y="335" width="310" height="64" rx="10" class="path"/>
+  <text x="268" y="361" class="h">④ 隧道 / 应用打洞</text>
+  <text x="268" y="382" class="s">可能绕过预期的网络边界，需逐一核实</text>
+
+  <rect x="630" y="70" width="240" height="350" rx="14" class="box"/>
+  <text x="650" y="100" class="h">NAS 上的服务</text>
+
+  <rect x="646" y="108" width="208" height="128" rx="10" class="mgmt"/>
+  <text x="662" y="134" class="h red">管理类服务</text>
+  <text x="662" y="156" class="s">管理后台 · SSH · 系统接口</text>
+  <text x="662" y="181" class="s red">不直接暴露公网</text>
+  <text x="662" y="201" class="s red">经 VPN 等受控通道访问</text>
+
+  <rect x="646" y="252" width="208" height="150" rx="10" class="app"/>
+  <text x="662" y="278" class="h blue">普通应用服务</text>
+  <text x="662" y="300" class="s">Jellyfin · Immich 等</text>
+  <text x="662" y="325" class="s blue">确有需求时可经反向代理</text>
+  <text x="662" y="345" class="s blue">以 HTTPS 提供公网访问</text>
+  <text x="662" y="370" class="s">边界规则细节见第 02 章</text>
+
+  <path d="M160,244 C206,244 200,121 244,121" class="line"/>
+  <path d="M160,244 C206,244 200,203 244,203" class="line"/>
+  <path d="M160,244 C206,244 200,285 244,285" class="line"/>
+  <path d="M160,244 C206,244 200,367 244,367" class="line"/>
+  <path d="M566,121 H624" class="line"/>
+  <path d="M566,203 H624" class="line"/>
+  <path d="M566,285 H624" class="line"/>
+  <path d="M566,367 H624" class="line"/>
+
+  <rect x="30" y="452" width="840" height="62" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="50" y="478" class="h">从外部验证</text>
+  <text x="50" y="501" class="s">分别以 IPv4 与 IPv6 从外网测试：确认只有预期服务可达，管理类服务与未使用端口均不可达。</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="3-2-1 备份结构">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:20px;font-weight:700}
+      .h{font-size:16px;font-weight:600}
+      .s{font-size:13px;fill:#475569}
+      .blue{fill:#1d4ed8}
+      .primary{fill:#eff6ff;stroke:#60a5fa;stroke-width:1.5}
+      .copy{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5}
+      .panel{fill:#f1f5f9;stroke:#cbd5e1;stroke-width:1.5}
+      .line{stroke:#64748b;stroke-width:1.5;fill:none;marker-end:url(#arrow)}
+      .plain{stroke:#64748b;stroke-width:1.5;fill:none}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="500" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">3-2-1 备份结构</text>
+  <text x="30" y="66" class="s">3 份数据（含原始数据）· 2 种介质 · 1 份异地：至少一份备份不受 NAS 管理权限控制。</text>
+
+  <rect x="280" y="88" width="340" height="70" rx="12" class="primary"/>
+  <text x="450" y="117" text-anchor="middle" class="h blue">第 1 份：NAS 本机存储</text>
+  <text x="450" y="139" text-anchor="middle" class="s">原始数据，处于使用状态</text>
+
+  <path d="M450,158 C450,215 225,175 220,226" class="line"/>
+  <path d="M450,158 C450,215 675,175 680,226" class="line"/>
+
+  <rect x="40" y="232" width="360" height="88" rx="12" class="copy"/>
+  <text x="220" y="262" text-anchor="middle" class="h">第 2 份：另一台设备或介质</text>
+  <text x="220" y="286" text-anchor="middle" class="s">外置硬盘、第二台 NAS、另一块离线磁盘</text>
+
+  <rect x="500" y="232" width="360" height="88" rx="12" class="copy"/>
+  <text x="680" y="262" text-anchor="middle" class="h">第 3 份：异地或离线位置</text>
+  <text x="680" y="286" text-anchor="middle" class="s">异地设备、可信云端、妥善保管的离线硬盘</text>
+
+  <rect x="40" y="350" width="400" height="120" rx="12" class="panel"/>
+  <text x="60" y="380" class="h">防同时失守</text>
+  <text x="60" y="406" class="s">· 本机快照与 RAID 不算独立备份</text>
+  <text x="60" y="428" class="s">· 备份账户仅有写入与新增权限，不能删除历史备份</text>
+  <text x="60" y="450" class="s">· 备份凭据与恢复密钥独立保存</text>
+
+  <rect x="460" y="350" width="400" height="120" rx="12" class="panel"/>
+  <text x="480" y="380" class="h">验证可恢复</text>
+  <text x="480" y="406" class="s">· 检查任务成功与备份文件完整</text>
+  <text x="480" y="428" class="s">· 定期抽取文件或目录实际执行恢复测试</text>
+  <text x="480" y="450" class="s">· 恢复测试留存记录，而非只看任务状态</text>
+</svg>

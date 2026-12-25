@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 832" width="900" height="832" role="img" aria-label="入侵后处置流程">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrowg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#1e293b}
+      .title{font-size:18px;font-weight:700}
+      .h{font-size:14px;font-weight:600}
+      .s{font-size:12.5px;fill:#475569}
+      .green{fill:#15803d}
+      .red{fill:#b91c1c}
+      .box{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5}
+      .ask{fill:#fffbeb;stroke:#fbbf24;stroke-width:1.5}
+      .safe{fill:#f0fdf4;stroke:#4ade80;stroke-width:1.5}
+      .risk{fill:#fef2f2;stroke:#f87171;stroke-width:1.5}
+      .conn{stroke:#64748b;stroke-width:1.5;fill:none}
+      .line{stroke:#64748b;stroke-width:1.5;fill:none;marker-end:url(#arrow)}
+      .lineg{stroke:#16a34a;stroke-width:1.5;fill:none;marker-end:url(#arrowg)}
+      .liner{stroke:#dc2626;stroke-width:1.5;fill:none;marker-end:url(#arrowr)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="832" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="30" y="42" class="title">入侵后处置流程</text>
+  <text x="30" y="66" class="s">先隔离再排查，先保全再清理；恢复完成后必须复检配置。</text>
+
+  <rect x="240" y="88" width="420" height="52" rx="10" class="box"/>
+  <text x="450" y="119" text-anchor="middle" class="h">发现入侵迹象</text>
+
+  <rect x="240" y="164" width="420" height="52" rx="10" class="box"/>
+  <text x="450" y="195" text-anchor="middle" class="h">隔离受影响设备：断开公网；怀疑横向移动时一并断网</text>
+
+  <rect x="240" y="240" width="420" height="52" rx="10" class="box"/>
+  <text x="450" y="271" text-anchor="middle" class="h">保全日志与证据：不急于清理，不急于重装</text>
+
+  <rect x="240" y="316" width="420" height="52" rx="10" class="box"/>
+  <text x="450" y="347" text-anchor="middle" class="h">排查：异常账户 / 凭据 / SSH 密钥 / 计划任务 / 服务 / 容器</text>
+
+  <rect x="240" y="392" width="420" height="52" rx="10" class="box"/>
+  <text x="450" y="423" text-anchor="middle" class="h">撤销已泄露的密码、Token 与其他访问凭据</text>
+
+  <rect x="240" y="468" width="420" height="52" rx="10" class="ask"/>
+  <text x="450" y="499" text-anchor="middle" class="h">评估入侵程度：是否已取得高权限控制？</text>
+
+  <path d="M450,140 V158" class="line"/>
+  <path d="M450,216 V234" class="line"/>
+  <path d="M450,292 V310" class="line"/>
+  <path d="M450,368 V386" class="line"/>
+  <path d="M450,444 V462" class="line"/>
+
+  <path d="M450,520 V528 Q450,540 438,540 H257 Q245,540 245,552 V564" class="lineg"/>
+  <path d="M450,520 V528 Q450,540 462,540 H643 Q655,540 655,552 V564" class="liner"/>
+  <text x="330" y="560" text-anchor="middle" class="s green">未取得高权限</text>
+  <text x="570" y="560" text-anchor="middle" class="s red">已取得高权限</text>
+
+  <rect x="70" y="570" width="350" height="72" rx="10" class="safe"/>
+  <text x="245" y="602" text-anchor="middle" class="h green">修复漏洞、清理、加固</text>
+  <text x="245" y="626" text-anchor="middle" class="s">并持续观察</text>
+
+  <rect x="480" y="570" width="350" height="72" rx="10" class="risk"/>
+  <text x="655" y="602" text-anchor="middle" class="h red">使用可信安装介质</text>
+  <text x="655" y="626" text-anchor="middle" class="s">重新安装系统</text>
+
+  <path d="M245,642 V654 M655,642 V654 M245,654 H655" class="conn"/>
+  <path d="M450,654 V682" class="line"/>
+
+  <rect x="240" y="688" width="420" height="52" rx="10" class="box"/>
+  <text x="450" y="719" text-anchor="middle" class="h">从确认干净的备份恢复数据与服务</text>
+
+  <path d="M450,740 V758" class="line"/>
+
+  <rect x="240" y="764" width="420" height="52" rx="10" class="box"/>
+  <text x="450" y="795" text-anchor="middle" class="h">恢复后复检公网入口、账户权限与应用配置</text>
+</svg>
