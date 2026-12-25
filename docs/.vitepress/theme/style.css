@@ -141,3 +141,11 @@
     white-space: nowrap;
   }
 }
+
+/**
+ * 组件：文档图片
+ * 点击图片可打开 Viewer.js 放大查看，鼠标样式提示可点击。
+ */
+.vp-doc img {
+  cursor: zoom-in;
+}
