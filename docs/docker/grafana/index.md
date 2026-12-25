@@ -1,4 +1,4 @@
-# Docker Compose 部署 Grafana + Prometheus + Node Exporter
+# Docker Compose 部署 Grafana、Prometheus 与 Node Exporter
 
 Grafana 是一款开源的数据可视化与监控平台，可借助灵活的仪表板展示来自 Prometheus、InfluxDB、Elasticsearch、Graphite 等多种数据源的指标。本教程演示如何使用 Docker Compose 快速部署 Grafana、Prometheus 与 Node Exporter，实现主机监控与数据可视化。
 

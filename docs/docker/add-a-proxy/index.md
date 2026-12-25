@@ -1,4 +1,4 @@
-# Debian 为 Docker 添加代理指引
+# Debian 配置 Docker 代理
 
 > 方案依据 Docker 官方《Configure the Docker daemon to use a proxy server》文档整理。
 

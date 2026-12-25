@@ -1,4 +1,4 @@
-# Debian系统通过Cockpit面板直通硬盘安装黑群晖
+# Debian 通过 Cockpit 直通硬盘安装群晖 DSM
 
 ## 一、开启IOMMU功能实现硬件直通
 

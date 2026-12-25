@@ -1,4 +1,4 @@
-# Debian系统最小化安装教程
+# Debian 系统最小化安装指南
 
 > 本组「手动部署」页面是不依赖 DebNAS 脚本的参考流程，适合想了解每一步在做什么，或系统不在脚本支持范围（Debian 12/13 amd64）时使用。新手建议直接按[快速开始](/guide/getting-started/)使用脚本部署；本组中的 Cockpit、Docker、安全防护等章节与脚本功能重叠时，以[功能指南](/guide/script-introduction/)中的对应模块为准。
 

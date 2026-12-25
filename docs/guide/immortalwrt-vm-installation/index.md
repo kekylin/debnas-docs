@@ -1,4 +1,4 @@
-# 虚拟机安装 ImmortalWrt 教程
+# ImmortalWrt 软路由虚拟机安装指南
 
 > 适用于在 DebNAS 主机上通过 Cockpit 创建 ImmortalWrt 虚拟机，并将其配置为旁路由使用。
 

@@ -1,4 +1,4 @@
-# 内网穿透服务Tailscale安装使用教程
+# Tailscale 内网穿透安装与使用指南
 ## 前言：
 Tailscale属于一种虚拟组网工具,基于WireGuard。他能帮助我们把安装了Tailscale服务的机器,都放到同一个局域网。  
 

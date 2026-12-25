@@ -1,8 +1,8 @@
 ---
-title: Docker版Chrome浏览器部署教程
+title: Docker 部署 Chrome 浏览器
 ---
 
-# Docker版Chrome浏览器部署教程
+# Docker 部署 Chrome 浏览器
 
 ## 概述
 

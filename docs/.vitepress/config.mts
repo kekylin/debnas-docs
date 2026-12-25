@@ -13,8 +13,8 @@ export default defineConfig({
     logo: '/debian-logo.png',
     nav: [
       { text: '首页', link: '/' },
-      { text: 'DebNAS文档', link: '/guide/what-is-debnas/' },
-      { text: 'Docker教程', link: '/docker/add-a-proxy/' },
+      { text: 'DebNAS 文档', link: '/guide/what-is-debnas/' },
+      { text: 'Docker 教程', link: '/docker/add-a-proxy/' },
       { text: '关于', link: '/about/disclaimer/' }
     ],
     sidebar: {
@@ -23,7 +23,7 @@ export default defineConfig({
           text: '介绍',
           collapsed: false,
           items: [
-            { text: '什么是DebNAS', link: '/guide/what-is-debnas/' },
+            { text: 'DebNAS 简介', link: '/guide/what-is-debnas/' },
             { text: '项目概览', link: '/guide/project-overview/' },
             { text: '成果展示', link: '/guide/achievement/' }
           ]
@@ -52,7 +52,7 @@ export default defineConfig({
           ]
         },
         {
-          text: '帮助与排障',
+          text: '帮助与故障排除',
           collapsed: false,
           items: [
             { text: '遇到问题', link: '/guide/troubleshooting/' },
@@ -76,19 +76,19 @@ export default defineConfig({
             { text: '系统调优', link: '/guide/system-optimize/' },
             { text: '安全防护', link: '/guide/security/' },
             { text: '存储管理', link: '/guide/storage-management/' },
-            { text: '安装Docker', link: '/guide/install-docker/' }
+            { text: '安装 Docker', link: '/guide/install-docker/' }
           ]
         },
         {
-          text: '扩展教程',
+          text: '扩展指南',
           collapsed: false,
           items: [
-            { text: '虚拟机使用教程', link: '/guide/vm-usage/' },
-            { text: '虚拟安装黑群晖系统', link: '/guide/synology-vm/' },
+            { text: '虚拟机使用指南', link: '/guide/vm-usage/' },
+            { text: '虚拟机安装群晖 DSM', link: '/guide/synology-vm/' },
             { text: '虚拟机安装 ImmortalWrt 软路由', link: '/guide/immortalwrt-vm-installation/' },
-            { text: '启用SMB文件共享', link: '/guide/smb-sharing/' },
-            { text: 'Nginx反代限制国外IP访问', link: '/guide/nginx-foreign-ip-block/' },
-            { text: '内网穿透服务Tailscale', link: '/guide/tailscale-tunnel-service/' }
+            { text: '启用 SMB 文件共享', link: '/guide/smb-sharing/' },
+            { text: 'Nginx 反向代理限制境外 IP 访问', link: '/guide/nginx-foreign-ip-block/' },
+            { text: 'Tailscale 内网穿透', link: '/guide/tailscale-tunnel-service/' }
           ]
         },
         {
@@ -104,7 +104,7 @@ export default defineConfig({
           text: '实用配置',
           collapsed: false,
           items: [
-            { text: '添加代理', link: '/docker/add-a-proxy/' }
+            { text: '配置代理', link: '/docker/add-a-proxy/' }
           ]
         },
         {
@@ -125,7 +125,7 @@ export default defineConfig({
               ]
             },
             {
-              text: '系统监测',
+              text: '系统监控',
               items: [
                 { text: 'Beszel', link: '/docker/beszel/' },
                 { text: 'Grafana', link: '/docker/grafana/' }
@@ -144,7 +144,7 @@ export default defineConfig({
               ]
             },
             {
-              text: '影音视听',
+              text: '影音娱乐',
               items: [
                 { text: 'Jellyfin', link: '/docker/jellyfin/' },
                 { text: 'MoviePilot', link: '/docker/moviepilot/' },
@@ -171,10 +171,10 @@ export default defineConfig({
               ]
             },
             {
-              text: '综合类别',
+              text: '综合工具',
               items: [
                 { text: 'Scrutiny', link: '/docker/scrutiny/' },
-                { text: 'Chrome浏览器', link: '/docker/chrome-browser/' }
+                { text: 'Chrome 浏览器', link: '/docker/chrome-browser/' }
               ]
             }
           ]
