@@ -149,3 +149,60 @@
 .vp-doc img {
   cursor: zoom-in;
 }
+
+/**
+ * 布局：宽屏自适应
+ * VitePress 默认将带右侧目录的正文限制在 688px，宽屏下两侧留白过大。
+ * 按屏幕宽度分档放宽正文与目录宽度，使版面利用更充分。
+ */
+@media (min-width: 1280px) {
+  .VPDoc.has-aside .content .content-container {
+    max-width: 760px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .VPDoc.has-aside .content .content-container {
+    max-width: 880px;
+  }
+
+  .VPDoc:not(.has-aside) .container {
+    max-width: 1280px;
+  }
+
+  .VPDoc:not(.has-aside) .content {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1680px) {
+  :root {
+    --vp-layout-max-width: 1680px;
+  }
+
+  .VPDoc.has-sidebar .container {
+    max-width: 1520px;
+  }
+
+  .VPDoc.has-aside .content .content-container {
+    max-width: 960px;
+  }
+
+  .VPDoc.has-sidebar .aside {
+    max-width: 288px;
+    padding-left: 40px;
+  }
+
+  .VPDoc .aside .aside-container,
+  .VPDoc .aside .aside-curtain {
+    width: 248px;
+  }
+
+  .VPDoc:not(.has-aside) .container {
+    max-width: 1440px;
+  }
+
+  .VPDoc:not(.has-aside) .content {
+    max-width: 1080px;
+  }
+}
