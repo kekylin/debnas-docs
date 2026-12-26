@@ -138,7 +138,17 @@ Cron 任务使用统一的命令环境，不会继承你在交互终端里临时
 
 ## 定时任务
 
-当前会登记周期任务的模块为 `auto-updates`、`wallpaper`、`sys-patches`、`hosts-sync`、`threat-ips`，默认调度均为每天 00:00。任务写入 root 的 crontab，带有 `# DEBNAS-CRON: <模块ID>` 标记，命令格式为：
+当前会登记周期任务的模块与默认调度：
+
+| 模块 | 默认调度 | Cron 表达式 |
+|---|---|---|
+| 威胁 IP 封禁（`threat-ips`） | 每天 00:15 | `15 0 * * *` |
+| 同步 Hosts（`hosts-sync`） | 每天 00:30 | `30 0 * * *` |
+| 登录页壁纸（`wallpaper`） | 每天 00:45 | `45 0 * * *` |
+| 检查系统更新（`sys-patches`） | 每天 01:00 | `0 1 * * *` |
+| 自动安全更新（`auto-updates`） | 每天 01:15 | `15 1 * * *` |
+
+任务写入 root 的 crontab，带有 `# DEBNAS-CRON: <模块ID>` 标记，命令格式为：
 
 ```text
 0 0 * * * DEBNAS_CRON_MODE=1 /usr/local/bin/debnas run <模块ID> # DEBNAS-CRON: <模块ID>
