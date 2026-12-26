@@ -125,7 +125,7 @@ Debian 13 基础软件源带的 Cockpit 版本可能低于 347。先确认「基
 ::: details 技术细节
 - 启用时询问的定时表达式默认每天 00:45，可填五字段 Cron 表达式，例如 `0 6 * * *` 表示每天 06:00；实际按服务器系统时区和 Cron 服务执行。
 - 禁用会删除本模块生成的 `login-bg.png` 和 `branding.css`，保留 `/etc/cockpit/branding/` 中的其他文件，并把 `/etc/cockpit/issue.cockpit` 恢复为默认文字。
-- 启用壁纸或修改生效的样式会重启 `cockpit.service` 或 `cockpit.socket`，当前管理页面可能断开。
+- 启用、禁用或样式文件变化后，会在功能状态、定时任务和文件处理完成后重启 `cockpit.service` 或 `cockpit.socket`，当前管理页面可能断开；稍后刷新 Cockpit 登录页即可。
 - 壁纸、标题和版权文字来自 `https://www.bing.com/HPImageArchive.aspx`。接口或图片下载失败、图片地址不合法、下载到的文件不是 PNG/JPEG 时会报错退出；标题或版权字段缺失不会中断，只是登录页不显示对应文字。
 :::
 
